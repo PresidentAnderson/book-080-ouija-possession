@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "101ways-ouija-possession",
+  "routes": [
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
